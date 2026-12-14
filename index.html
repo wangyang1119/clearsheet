@@ -1,27 +1,144 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ClearSheet – Offline Handwriting Eraser & Support</title>
+  <title>ClearSheet – Offline Handwriting &amp; Pen Eraser for Worksheets (iOS)</title>
+  <meta name="description" content="Erase red, blue, green pen marks and yellow highlighter from exam papers and workbooks on iPhone &amp; iPad. 100% offline on-device processing, A4 PDF export, one-time purchase with no subscriptions." />
+  <meta name="apple-itunes-app" content="app-id=6838632575" />
+  <link rel="canonical" href="https://wangyang1119.github.io/clearsheet/" />
+  <link rel="alternate" hreflang="en" href="https://wangyang1119.github.io/clearsheet/" />
+  <link rel="alternate" hreflang="ja" href="https://wangyang1119.github.io/clearsheet/ja.html" />
+  <link rel="alternate" hreflang="ko" href="https://wangyang1119.github.io/clearsheet/ko.html" />
+  <link rel="alternate" hreflang="ar" href="https://wangyang1119.github.io/clearsheet/ar.html" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://wangyang1119.github.io/clearsheet/zh-hant.html" />
+  <link rel="alternate" hreflang="x-default" href="https://wangyang1119.github.io/clearsheet/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="ClearSheet – Erase Handwriting from Worksheets &amp; Exam Papers" />
+  <meta property="og:description" content="Erase red, blue, green pen marks and yellow highlighter from exam papers and workbooks on iPhone &amp; iPad. 100% offline on-device processing, A4 PDF export, one-time purchase with no subscriptions." />
+  <meta property="og:url" content="https://wangyang1119.github.io/clearsheet/" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "ClearSheet: Erase Handwriting",
+      "inLanguage": "en",
+      "operatingSystem": "iOS, iPadOS",
+      "applicationCategory": "EducationApplication",
+      "description": "Erase red, blue, green pen marks and yellow highlighter from exam papers and workbooks on iPhone & iPad. 100% offline on-device processing, A4 PDF export, one-time purchase with no subscriptions.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "description": "Free to clean up to 5 worksheets. Optional one-time Lifetime Pro upgrade with no recurring subscriptions."
+      },
+      "featureList": [
+        "Smart Ink & Highlighter Removal: Automatically filters red, blue, and green pen marks as well as yellow highlighter while preserving crisp printed questions.",
+        "Print-Ready Scan Enhancement: Removes shadows, creases, and paper tints for sharp black text on a clean white background.",
+        "Precision Manual Touch-Up: Fine-tune remaining pencil or pen marks with single-finger Box Select, Eraser Brush, two-finger zoom, and Hold-to-Compare.",
+        "HD Image & A4 PDF Export: Save high-resolution images or export clean A4 practice PDFs ready for home or convenience-store printing.",
+        "Privacy-First Offline Engine: Zero cloud uploads, no account required, and works seamlessly even in Airplane Mode."
+      ],
+      "downloadUrl": "https://apps.apple.com/app/id6838632575",
+      "url": "https://wangyang1119.github.io/clearsheet/"
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do I erase pen and highlighter handwriting from a worksheet on iPhone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open ClearSheet, scan your paper or import a photo from your library, and let the on-device filter automatically remove red, blue, and green ink plus yellow highlighter while keeping printed questions intact. Then save as an HD image or printable A4 PDF."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can ClearSheet clean up leftover pencil marks or stubborn notes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Use single-finger Box Select to clear whole answer blocks at once, or refine tight areas with the Eraser Brush, two-finger zoom, and Hold-to-Compare against your original scan."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are my worksheets uploaded to any server?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. All image processing and PDF generation run 100% locally on your iPhone or iPad. Your documents never leave your device, and no account or login is required."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does pricing work? Is there a subscription?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No subscriptions. You can clean up to 5 worksheets for free. ClearSheet Lifetime Pro is a single one-time purchase that unlocks unlimited cleaning and A4 PDF exports forever."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I restore my purchase on a new iPhone or iPad?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Open the upgrade screen in ClearSheet and tap \"Restore Purchases\" while signed in with the same Apple ID used for the original purchase."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
   <style>
     :root {
       --bg: #f3f8fc;
       --card: #ffffff;
       --primary: #2563eb;
+      --primary-dark: #1d4ed8;
       --text: #1e293b;
       --muted: #64748b;
       --border: #e2e8f0;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "PingFang TC", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.6;
-      padding: 24px 16px 48px;
+      line-height: 1.7;
+      padding: 20px 16px 48px;
     }
-    .container { max-width: 760px; margin: 0 auto; }
+    .container { max-width: 780px; margin: 0 auto; }
+    .lang-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 18px;
+      font-size: 0.86rem;
+    }
+    .lang-nav a {
+      color: var(--muted);
+      text-decoration: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 5px 13px;
+      border-radius: 999px;
+      transition: border-color 0.15s, color 0.15s, background 0.15s;
+    }
+    .lang-nav a:hover { border-color: var(--primary); color: var(--primary); }
+    .lang-nav a.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+      font-weight: 600;
+    }
     .hero {
       background: linear-gradient(135deg, #e0f2fe 0%, #eff6ff 100%);
       border: 1px solid #bae6fd;
@@ -30,18 +147,48 @@
       text-align: center;
       margin-bottom: 24px;
     }
-    .hero h1 { font-size: 2rem; color: #0f172a; margin-bottom: 8px; }
-    .hero p { color: #334155; font-size: 1.05rem; max-width: 560px; margin: 0 auto; }
+    .hero h1 { font-size: 2rem; color: #0f172a; margin-bottom: 10px; line-height: 1.25; }
+    .hero p { color: #334155; font-size: 1.05rem; max-width: 580px; margin: 0 auto; }
     .badge {
       display: inline-block;
       margin-top: 16px;
       background: #dbeafe;
-      color: #1d4ed8;
+      color: var(--primary-dark);
       font-size: 0.85rem;
       font-weight: 600;
       padding: 6px 14px;
       border-radius: 999px;
     }
+    .cta-row {
+      margin-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 11px 22px;
+      border-radius: 12px;
+      font-size: 0.96rem;
+    }
+    .btn:hover { background: var(--primary-dark); }
+    .btn-outline {
+      display: inline-block;
+      background: #ffffff;
+      color: var(--primary);
+      border: 1px solid #bfdbfe;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-size: 0.96rem;
+    }
+    .btn-outline:hover { border-color: var(--primary); }
     .card {
       background: var(--card);
       border: 1px solid var(--border);
@@ -50,24 +197,25 @@
       margin-bottom: 20px;
       box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
     }
-    h2 { font-size: 1.25rem; margin-bottom: 14px; color: #0f172a; }
-    ul { padding-left: 20px; color: #334155; }
+    h2 { font-size: 1.22rem; margin-bottom: 14px; color: #0f172a; }
+    ul { padding-inline-start: 20px; color: #334155; margin-bottom: 10px; }
     li { margin-bottom: 8px; }
-    .faq-item { margin-bottom: 16px; }
+    .faq-item { margin-bottom: 18px; }
     .faq-item:last-child { margin-bottom: 0; }
     .faq-q { font-weight: 600; color: #0f172a; margin-bottom: 4px; }
     .faq-a { color: var(--muted); font-size: 0.95rem; }
-    .btn {
-      display: inline-block;
-      margin-top: 12px;
-      background: var(--primary);
-      color: #ffffff;
-      text-decoration: none;
-      font-weight: 600;
-      padding: 10px 20px;
-      border-radius: 10px;
+    .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 22px; }
+    .back { display: inline-block; margin-bottom: 16px; font-weight: 500; font-size: 0.95rem; color: var(--primary); text-decoration: none; }
+    .policy-body p { color: #334155; font-size: 0.96rem; margin-bottom: 12px; }
+    .policy-body h2 { font-size: 1.12rem; margin: 22px 0 8px; }
+    .policy-body a { color: var(--primary); text-decoration: none; }
+    .note {
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.86rem;
+      color: var(--muted);
     }
-    .btn:hover { opacity: 0.92; }
     footer {
       text-align: center;
       color: var(--muted);
@@ -79,48 +227,74 @@
 </head>
 <body>
   <div class="container">
+    <nav class="lang-nav" aria-label="Language Switcher">
+      <a href="index.html" class="active" aria-current="page">English</a>
+      <a href="ja.html">日本語</a>
+      <a href="ko.html">한국어</a>
+      <a href="ar.html">العربية</a>
+      <a href="zh-hant.html">繁體中文</a>
+    </nav>
+
     <header class="hero">
-      <h1>ClearSheet</h1>
-      <p>Turn marked-up worksheets and exam papers into clean, print-ready practice sheets in seconds.</p>
-      <span class="badge">100% On-Device · No Subscriptions</span>
+      <h1>ClearSheet: Erase Handwriting</h1>
+      <p>Turn marked-up worksheets, workbooks, and exam papers into clean, print-ready A4 practice sheets in seconds on iPhone &amp; iPad.</p>
+      <span class="badge">100% On-Device Offline · One-Time Purchase · No Subscriptions</span>
+      <div class="cta-row">
+        <a class="btn" href="https://apps.apple.com/app/id6838632575" target="_blank" rel="noopener">Download on the App Store</a>
+        <a class="btn-outline" href="#faq">Read FAQ</a>
+      </div>
     </header>
 
     <section class="card">
       <h2>Key Features</h2>
       <ul>
-        <li><strong>Smart Ink & Highlighter Removal:</strong> Automatically filters red, blue, and green pen marks as well as yellow highlighter while preserving printed questions.</li>
-        <li><strong>Print-Ready Scan Enhancement:</strong> Removes shadows and paper tints for crisp black text on a clean white background.</li>
-        <li><strong>Precision Manual Touch-Up:</strong> Fine-tune remaining marks with single-finger Box Select, Eraser Brush, two-finger zoom, and Hold-to-Compare.</li>
-        <li><strong>HD Image & A4 PDF Export:</strong> Save high-resolution images or export clean A4 practice PDFs ready for printing.</li>
+        <li><strong>Smart Ink &amp; Highlighter Removal:</strong> Automatically filters red, blue, and green pen marks as well as yellow highlighter while preserving crisp printed questions.</li>
+        <li><strong>Print-Ready Scan Enhancement:</strong> Removes shadows, creases, and paper tints for sharp black text on a clean white background.</li>
+        <li><strong>Precision Manual Touch-Up:</strong> Fine-tune remaining pencil or pen marks with single-finger Box Select, Eraser Brush, two-finger zoom, and Hold-to-Compare.</li>
+        <li><strong>HD Image &amp; A4 PDF Export:</strong> Save high-resolution images or export clean A4 practice PDFs ready for home or convenience-store printing.</li>
+        <li><strong>Privacy-First Offline Engine:</strong> Zero cloud uploads, no account required, and works seamlessly even in Airplane Mode.</li>
       </ul>
     </section>
 
-    <section class="card">
+    <section class="card" id="faq">
       <h2>Frequently Asked Questions</h2>
       <div class="faq-item">
+        <div class="faq-q">How do I erase pen and highlighter handwriting from a worksheet on iPhone?</div>
+        <div class="faq-a">Open ClearSheet, scan your paper or import a photo from your library, and let the on-device filter automatically remove red, blue, and green ink plus yellow highlighter while keeping printed questions intact. Then save as an HD image or printable A4 PDF.</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">Can ClearSheet clean up leftover pencil marks or stubborn notes?</div>
+        <div class="faq-a">Yes. Use single-finger Box Select to clear whole answer blocks at once, or refine tight areas with the Eraser Brush, two-finger zoom, and Hold-to-Compare against your original scan.</div>
+      </div>
+
+      <div class="faq-item">
         <div class="faq-q">Are my worksheets uploaded to any server?</div>
-        <div class="faq-a">No. All image processing runs 100% locally on your iPhone or iPad. Your documents never leave your device.</div>
+        <div class="faq-a">No. All image processing and PDF generation run 100% locally on your iPhone or iPad. Your documents never leave your device, and no account or login is required.</div>
       </div>
+
       <div class="faq-item">
-        <div class="faq-q">How does pricing work?</div>
-        <div class="faq-a">You can clean up to 5 worksheets for free. ClearSheet Lifetime Pro is a single one-time purchase that unlocks unlimited cleaning and A4 PDF exports forever—no recurring subscriptions.</div>
+        <div class="faq-q">How does pricing work? Is there a subscription?</div>
+        <div class="faq-a">No subscriptions. You can clean up to 5 worksheets for free. ClearSheet Lifetime Pro is a single one-time purchase that unlocks unlimited cleaning and A4 PDF exports forever.</div>
       </div>
+
       <div class="faq-item">
-        <div class="faq-q">How do I restore my purchase on a new device?</div>
-        <div class="faq-a">Open the upgrade screen in ClearSheet and tap "Restore Purchases" while signed in with the same Apple ID used for the original purchase.</div>
+        <div class="faq-q">How do I restore my purchase on a new iPhone or iPad?</div>
+        <div class="faq-a">Open the upgrade screen in ClearSheet and tap &quot;Restore Purchases&quot; while signed in with the same Apple ID used for the original purchase.</div>
       </div>
     </section>
 
     <section class="card">
       <h2>Contact Support</h2>
-      <p style="color: var(--muted); font-size: 0.95rem;">
-        Have a question, feedback, or need help with ClearSheet? Reach out anytime and we will respond as soon as possible.
-      </p>
-      <a class="btn" href="mailto:startfrom2026@163.com?subject=ClearSheet%20Support">Email Support</a>
+      <p style="color: var(--muted); font-size: 0.95rem;">Have a question, feedback, or need help with ClearSheet? Reach out anytime and we will respond as soon as possible.</p>
+      <div class="cta-row" style="justify-content: flex-start; margin-top: 14px;">
+        <a class="btn" href="mailto:startfrom2026@163.com?subject=ClearSheet%20Support">Email Support</a>
+        <a class="btn-outline" href="https://apps.apple.com/app/id6838632575" target="_blank" rel="noopener">View on App Store</a>
+      </div>
     </section>
 
     <footer>
-      <p>&copy; 2026 ClearSheet · <a href="privacy.html">Privacy Policy</a></p>
+      <p>&copy; 2026 ClearSheet · <a href="privacy.html">Privacy Policy</a> · <a href="https://apps.apple.com/app/id6838632575" target="_blank" rel="noopener">App Store</a></p>
     </footer>
   </div>
 </body>

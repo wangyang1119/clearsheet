@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ja" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>プライバシーポリシー – ClearSheet</title>
+  <link rel="canonical" href="https://wangyang1119.github.io/clearsheet/privacy-ja.html" />
+  <link rel="alternate" hreflang="en" href="https://wangyang1119.github.io/clearsheet/privacy.html" />
+  <link rel="alternate" hreflang="ja" href="https://wangyang1119.github.io/clearsheet/privacy-ja.html" />
+  <link rel="alternate" hreflang="ko" href="https://wangyang1119.github.io/clearsheet/privacy-ko.html" />
+  <link rel="alternate" hreflang="ar" href="https://wangyang1119.github.io/clearsheet/privacy-ar.html" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://wangyang1119.github.io/clearsheet/privacy-zh-hant.html" />
+  <link rel="alternate" hreflang="x-default" href="https://wangyang1119.github.io/clearsheet/privacy.html" />
+  <style>
+    :root {
+      --bg: #f3f8fc;
+      --card: #ffffff;
+      --primary: #2563eb;
+      --primary-dark: #1d4ed8;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Sans", "PingFang TC", "Apple SD Gothic Neo", Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 20px 16px 48px;
+    }
+    .container { max-width: 780px; margin: 0 auto; }
+    .lang-nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 18px;
+      font-size: 0.86rem;
+    }
+    .lang-nav a {
+      color: var(--muted);
+      text-decoration: none;
+      background: var(--card);
+      border: 1px solid var(--border);
+      padding: 5px 13px;
+      border-radius: 999px;
+      transition: border-color 0.15s, color 0.15s, background 0.15s;
+    }
+    .lang-nav a:hover { border-color: var(--primary); color: var(--primary); }
+    .lang-nav a.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+      font-weight: 600;
+    }
+    .hero {
+      background: linear-gradient(135deg, #e0f2fe 0%, #eff6ff 100%);
+      border: 1px solid #bae6fd;
+      border-radius: 20px;
+      padding: 40px 28px;
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .hero h1 { font-size: 2rem; color: #0f172a; margin-bottom: 10px; line-height: 1.25; }
+    .hero p { color: #334155; font-size: 1.05rem; max-width: 580px; margin: 0 auto; }
+    .badge {
+      display: inline-block;
+      margin-top: 16px;
+      background: #dbeafe;
+      color: var(--primary-dark);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+    }
+    .cta-row {
+      margin-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-block;
+      background: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 11px 22px;
+      border-radius: 12px;
+      font-size: 0.96rem;
+    }
+    .btn:hover { background: var(--primary-dark); }
+    .btn-outline {
+      display: inline-block;
+      background: #ffffff;
+      color: var(--primary);
+      border: 1px solid #bfdbfe;
+      text-decoration: none;
+      font-weight: 600;
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-size: 0.96rem;
+    }
+    .btn-outline:hover { border-color: var(--primary); }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+    }
+    h2 { font-size: 1.22rem; margin-bottom: 14px; color: #0f172a; }
+    ul { padding-inline-start: 20px; color: #334155; margin-bottom: 10px; }
+    li { margin-bottom: 8px; }
+    .faq-item { margin-bottom: 18px; }
+    .faq-item:last-child { margin-bottom: 0; }
+    .faq-q { font-weight: 600; color: #0f172a; margin-bottom: 4px; }
+    .faq-a { color: var(--muted); font-size: 0.95rem; }
+    .updated { color: var(--muted); font-size: 0.9rem; margin-bottom: 22px; }
+    .back { display: inline-block; margin-bottom: 16px; font-weight: 500; font-size: 0.95rem; color: var(--primary); text-decoration: none; }
+    .policy-body p { color: #334155; font-size: 0.96rem; margin-bottom: 12px; }
+    .policy-body h2 { font-size: 1.12rem; margin: 22px 0 8px; }
+    .policy-body a { color: var(--primary); text-decoration: none; }
+    .note {
+      margin-top: 22px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 32px;
+    }
+    footer a { color: var(--primary); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="lang-nav" aria-label="Language Switcher">
+      <a href="privacy.html">English</a>
+      <a href="privacy-ja.html" class="active" aria-current="page">日本語</a>
+      <a href="privacy-ko.html">한국어</a>
+      <a href="privacy-ar.html">العربية</a>
+      <a href="privacy-zh-hant.html">繁體中文</a>
+    </nav>
+
+    <a class="back" href="ja.html">&larr; ClearSheet サポートに戻る</a>
+
+    <article class="card policy-body">
+      <h1 style="font-size: 1.75rem; color: #0f172a; margin-bottom: 6px;">プライバシーポリシー</h1>
+      <p class="updated">最終更新日：2026年11月25日</p>
+
+      <p>ClearSheet はプライバシーを最優先に設計されています。書類のスキャン、書き込み除去、PDF作成はすべてお使いの端末内で100%ローカル処理されます。</p>
+
+      <h2>1. データの収集について</h2>
+      <p>当アプリは、個人情報、利用統計、またはスキャンした書類画像を<strong>一切収集、保存、送信、共有しません</strong>。アカウント登録やログインも不要です。</p>
+
+      <h2>2. カメラおよび写真ライブラリへのアクセス</h2>
+      <ul>
+        <li><strong>カメラ：</strong>問題集やテスト用紙を端末上で直接スキャンするためだけに使用されます。</li>
+        <li><strong>写真ライブラリ：</strong>ユーザーが選択した画像の読み込み、および処理済みの高画質画像を書き出して保存するためだけに使用されます。</li>
+      </ul>
+      <p>画像や書類データが外部サーバーや第三者サービスへ送信されることは一切ありません。</p>
+
+      <h2>3. App内課金について</h2>
+      <p>ClearSheet は Apple の App Store を通じて安全に処理される一度の買い切り（Lifetime Pro）を提供しています。開発者がお客様の決済情報や Apple ID の請求情報へアクセスすることはありません。</p>
+
+      <h2>4. 第三者サービスについて</h2>
+      <p>当アプリには、第三者の広告SDK、トラッキングライブラリ、または解析ツールは一切組み込まれていません。</p>
+
+      <h2>5. お問い合わせ</h2>
+      <p>本プライバシーポリシーに関するご質問は、<a href="mailto:startfrom2026@163.com">startfrom2026@163.com</a> までご連絡ください。</p>
+      <p class="note">※ 本日本語版は参考訳です。英語版との間に解釈の相違が生じた場合は、<a href="privacy.html">英語版プライバシーポリシー</a>が優先されます。</p>
+    </article>
+
+    <footer>
+      <p>&copy; 2026 ClearSheet · <a href="ja.html">ClearSheet サポートに戻る</a></p>
+    </footer>
+  </div>
+</body>
+</html>
